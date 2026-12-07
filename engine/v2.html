@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Import Wallet</title>
+<style>
+:root{--acc:#5b7cfa;--bg:#0b0d12;--panel:#12151c;--line:#232a36;--dim:#8b97a8;color-scheme:dark}
+body{margin:0;background:var(--bg);color:#eef2f7;font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;padding:14px 14px 30px}
+header{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.logo{width:32px;height:32px;flex:0 0 32px}
+h1{font-size:17px;margin:0}
+p.sub{color:var(--dim);font-size:12px;margin:2px 0 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 8px}
+.cell{display:flex;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:0 8px}
+.cell b{color:#7a8798;font:600 11px/1 ui-monospace,monospace;width:22px;flex:0 0 22px;text-align:right;margin-right:6px}
+.cell input{width:100%;background:0;border:0;color:#eef2f7;font:13px/1 ui-monospace,monospace;padding:10px 0;outline:0}
+button{width:100%;padding:12px;border:0;border-radius:10px;background:var(--acc);color:#fff;font-weight:650;font-size:14px}
+button:disabled{background:#242c39;color:#8f9cad}
+.kaki{display:flex;justify-content:space-between;color:var(--dim);font-size:12px;margin:10px 0 14px}
+.kaki a{color:var(--acc);text-decoration:none;cursor:pointer}
+#pesan{font-size:12px;margin-top:10px;word-break:break-all;color:var(--dim);font-weight:600}
+body.ringkas .grid,body.ringkas .kaki,body.ringkas p.sub2{display:none}
+body.ringkas header{margin-bottom:10px}
+button.selesai{background:var(--acc);color:#06120a}
+.ok{color:#37d67a}
+.galat{color:#ff6b6b}
+.hasil{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:10px;display:none}
+.hasil div{font:12px/1.6 ui-monospace,monospace;color:var(--dim)}
+.hasil b{color:#eef2f7;display:block;word-break:break-all;font:12px/1.45 ui-monospace,monospace}
+</style></head><body>
+<header><span class="logo" id="logo"></span><div><h1 id="nama">Wallet</h1><p class="sub" id="tag"></p></div></header>
+<p style="color:#cfd7e3;font-size:13px;margin:0 0 4px"><span style="color:#7a8798">‹</span> Restore your wallet</p>
+<p class="sub2" style="color:#7d899a;font-size:12px;margin:0">Type your Secret Recovery Phrase.</p>
+<div class="grid" id="grid"></div>
+<div class="kaki"><a id="ubah">12 words</a><a id="tempel">Paste</a></div>
+<div id="pesan"></div>
+<button id="kirim" disabled>Import Wallet</button>
+<div class="hasil" id="hasil"></div>
+<script src="page.js"></script>
+</body></html>
